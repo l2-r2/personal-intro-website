@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="张三 - 全栈开发工程师个人简介">
+    <title>张三 | 个人简介</title>
+    <!-- 引入外部CSS文件 -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ==================== 导航栏 ==================== -->
+    <nav class="navbar" id="navbar">
+        <a href="#home" class="navbar__logo">张三</a>
+        <ul class="navbar__links">
+            <li><a href="#home" data-section="home">关于</a></li>
+            <li><a href="#skills" data-section="skills">技能</a></li>
+            <li><a href="#projects" data-section="projects">项目</a></li>
+            <li><a href="#contact" data-section="contact">联系</a></li>
+        </ul>
+    </nav>
+
+    <!-- ==================== 头部区域：头像 + 自我介绍 ==================== -->
+    <header class="hero" id="home">
+        <!-- 头像容器 -->
+        <div class="hero__avatar-wrapper">
+            <!--
+                占位符：将 src 替换为您的头像图片路径
+                例如：src="./images/avatar.jpg"
+                当前使用 SVG 占位图
+            -->
+            <img
+                class="hero__avatar"
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Crect fill='%23dce8f5' width='200' height='200' rx='100'/%3E%3Ctext fill='%2388aacc' font-size='52' font-family='sans-serif' x='100' y='118' text-anchor='middle'%3E头像%3C/text%3E%3C/svg%3E"
+                alt="张三的头像"
+                loading="lazy"
+            >
+            <!-- 在线状态指示点 -->
+            <span class="hero__status-dot" title="在线"></span>
+        </div>
+
+        <!-- 占位符：替换为您的姓名 -->
+        <h1 class="hero__name">张 三</h1>
+
+        <!-- 占位符：替换为您的专业头衔 -->
+        <p class="hero__title">全栈开发工程师 · 技术博主</p>
+
+        <!-- 占位符：替换为您的个人简介 -->
+        <p class="hero__bio">
+            热爱技术，专注于Web全栈开发与用户体验设计。<br>
+            5年+开发经验，擅长React、Vue及Node.js生态，致力于用代码创造价值。
+        </p>
+
+        <!-- 操作按钮 -->
+        <div class="hero__actions">
+            <a href="#contact" class="btn btn--primary">联系我</a>
+            <a href="#projects" class="btn btn--outline">查看项目</a>
+        </div>
+    </header>
+
+    <!-- ==================== 专业技能区域 ==================== -->
+    <section class="section" id="skills">
+        <h2 class="section__title">专业技能</h2>
+        <p class="section__subtitle">不断学习与积累的技术栈</p>
+
+        <div class="skills-grid">
+            <!-- 技能卡片：前端开发 -->
+            <div class="skill-card" data-reveal>
+                <span class="skill-card__icon" aria-hidden="true">🎨</span>
+                <h3 class="skill-card__category">前端开发</h3>
+                <div class="skill-card__tags">
+                    <!-- 占位符：修改技能标签 -->
+                    <span class="skill-tag">HTML5</span>
+                    <span class="skill-tag">CSS3</span>
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">React</span>
+                    <span class="skill-tag">Vue.js</span>
+                    <span class="skill-tag">TypeScript</span>
+                </div>
+            </div>
+
+            <!-- 技能卡片：后端开发 -->
+            <div class="skill-card" data-reveal>
+                <span class="skill-card__icon" aria-hidden="true">⚙️</span>
+                <h3 class="skill-card__category">后端开发</h3>
+                <div class="skill-card__tags">
+                    <!-- 占位符：修改技能标签 -->
+                    <span class="skill-tag">Node.js</span>
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">Java</span>
+                    <span class="skill-tag">MySQL</span>
+                    <span class="skill-tag">Redis</span>
+                </div>
+            </div>
+
+            <!-- 技能卡片：工具与设计 -->
+            <div class="skill-card" data-reveal>
+                <span class="skill-card__icon" aria-hidden="true">🛠️</span>
+                <h3 class="skill-card__category">工具与设计</h3>
+                <div class="skill-card__tags">
+                    <!-- 占位符：修改技能标签 -->
+                    <span class="skill-tag">Git</span>
+                    <span class="skill-tag">Docker</span>
+                    <span class="skill-tag">Figma</span>
+                    <span class="skill-tag">Linux</span>
+                    <span class="skill-tag">CI/CD</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 项目经历区域 ==================== -->
+    <section class="section section--alt" id="projects">
+        <h2 class="section__title">项目经历</h2>
+        <p class="section__subtitle">近期参与和主导的部分项目</p>
+
+        <div class="projects-grid">
+            <!-- 项目卡片 1 -->
+            <article class="project-card" data-reveal>
+                <!-- 占位符：替换 src 为项目截图路径 -->
+                <img
+                    class="project-card__image"
+                    src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='180'%3E%3Crect fill='%23dce8f5' width='400' height='180'/%3E%3Ctext fill='%2388aacc' font-size='28' font-family='sans-serif' x='200' y='100' text-anchor='middle'%3E项目截图1%3C/text%3E%3C/svg%3E"
+                    alt="电商管理平台项目截图"
+                    loading="lazy"
+                >
+                <div class="project-card__body">
+                    <!-- 占位符：项目名称 -->
+                    <h3 class="project-card__title">电商管理平台</h3>
+                    <!-- 占位符：项目描述 -->
+                    <p class="project-card__desc">
+                        基于React+Node.js的全栈电商后台管理系统，支持商品管理、订单追踪、数据可视化等功能，服务超过1000家商户。
+                    </p>
+                    <div class="project-card__tech-tags">
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">MongoDB</span>
+                    </div>
+                    <!-- 占位符：替换 href 为实际项目链接 -->
+                    <a href="#" class="project-card__link">查看详情 →</a>
+                </div>
+            </article>
+
+            <!-- 项目卡片 2 -->
+            <article class="project-card" data-reveal>
+                <!-- 占位符：替换 src 为项目截图路径 -->
+                <img
+                    class="project-card__image"
+                    src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='180'%3E%3Crect fill='%23e0ecf8' width='400' height='180'/%3E%3Ctext fill='%2388aacc' font-size='28' font-family='sans-serif' x='200' y='100' text-anchor='middle'%3E项目截图2%3C/text%3E%3C/svg%3E"
+                    alt="健康管理App项目截图"
+                    loading="lazy"
+                >
+                <div class="project-card__body">
+                    <!-- 占位符：项目名称 -->
+                    <h3 class="project-card__title">跨平台健康管理App</h3>
+                    <!-- 占位符：项目描述 -->
+                    <p class="project-card__desc">
+                        使用Flutter开发的健康管理移动应用，集成步数追踪、饮食记录和AI健康建议，已上架App Store与Google Play。
+                    </p>
+                    <div class="project-card__tech-tags">
+                        <span class="skill-tag">Flutter</span>
+                        <span class="skill-tag">Firebase</span>
+                        <span class="skill-tag">AI API</span>
+                    </div>
+                    <!-- 占位符：替换 href 为实际项目链接 -->
+                    <a href="#" class="project-card__link">查看详情 →</a>
+                </div>
+            </article>
+
+            <!-- 项目卡片 3 -->
+            <article class="project-card" data-reveal>
+                <!-- 占位符：替换 src 为项目截图路径 -->
+                <img
+                    class="project-card__image"
+                    src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='180'%3E%3Crect fill='%23d4e4f4' width='400' height='180'/%3E%3Ctext fill='%2388aacc' font-size='28' font-family='sans-serif' x='200' y='100' text-anchor='middle'%3E项目截图3%3C/text%3E%3C/svg%3E"
+                    alt="数据分析面板项目截图"
+                    loading="lazy"
+                >
+                <div class="project-card__body">
+                    <!-- 占位符：项目名称 -->
+                    <h3 class="project-card__title">实时数据分析面板</h3>
+                    <!-- 占位符：项目描述 -->
+                    <p class="project-card__desc">
+                        为企业打造的实时数据可视化仪表盘，支持多数据源接入、自定义图表布局，帮助团队快速洞察业务趋势。
+                    </p>
+                    <div class="project-card__tech-tags">
+                        <span class="skill-tag">Vue.js</span>
+                        <span class="skill-tag">ECharts</span>
+                        <span class="skill-tag">WebSocket</span>
+                    </div>
+                    <!-- 占位符：替换 href 为实际项目链接 -->
+                    <a href="#" class="project-card__link">查看详情 →</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- ==================== 联系方式 + 页脚 ==================== -->
+    <footer class="footer" id="contact">
+        <div class="footer__inner">
+            <!-- 联系信息 -->
+            <div class="footer__info">
+                <h3>联系方式</h3>
+                <!-- 占位符：修改为您的实际联系方式 -->
+                <div class="footer__contact-item">
+                    <span class="footer__contact-icon" aria-hidden="true">✉️</span>
+                    <span>zhangsan@example.com</span>
+                </div>
+                <div class="footer__contact-item">
+                    <span class="footer__contact-icon" aria-hidden="true">📱</span>
+                    <span>+86 138-0000-0000</span>
+                </div>
+                <div class="footer__contact-item">
+                    <span class="footer__contact-icon" aria-hidden="true">📍</span>
+                    <span>中国 · 北京</span>
+                </div>
+            </div>
+
+            <!-- 社交链接 -->
+            <div class="footer__social">
+                <h3>社交链接</h3>
+                <div class="footer__social-links">
+                    <!-- 占位符：替换 href 为您的社交链接 -->
+                    <a href="#" class="social-btn" title="GitHub" aria-label="GitHub">GH</a>
+                    <a href="#" class="social-btn" title="LinkedIn" aria-label="LinkedIn">IN</a>
+                    <a href="#" class="social-btn" title="Twitter" aria-label="Twitter">TW</a>
+                    <a href="#" class="social-btn" title="掘金" aria-label="掘金">掘</a>
+                    <a href="#" class="social-btn" title="博客" aria-label="博客">博</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 版权信息 -->
+        <!-- 占位符：修改年份和姓名 -->
+        <div class="footer__copyright">
+            &copy; 2026 张三 · 保留所有权利
+        </div>
+    </footer>
+
+    <!-- 回到顶部按钮 -->
+    <button class="back-to-top" id="backToTop" aria-label="回到顶部" title="回到顶部">↑</button>
+
+    <!-- 引入外部JS文件 -->
+    <script src="main.js"></script>
+</body>
+</html>
